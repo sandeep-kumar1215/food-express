@@ -1,0 +1,7 @@
+# Netlify reads this file, so nothing has to be typed on its website.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
